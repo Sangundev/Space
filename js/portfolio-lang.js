@@ -47,8 +47,8 @@
       "Nghiên cứu hành vi người dùng di động, thiết kế giao diện Zalo Mini App và thư viện UI tái sử dụng.",
     "Designed interfaces, templates and features for 35+ apps and Mini Apps across many industries.":
       "Thiết kế giao diện, mẫu và tính năng cho hơn 35 ứng dụng và Mini App thuộc nhiều ngành.",
-    "Designed website and app interfaces with a unique identity, delivering 500+ website projects.":
-      "Thiết kế giao diện website, ứng dụng mang bản sắc riêng, hoàn thành hơn 500 dự án website.",
+    "Designed website and app interfaces with a unique identity, delivering 350+ website projects.":
+      "Thiết kế giao diện website, ứng dụng mang bản sắc riêng, hoàn thành hơn 350 dự án website.",
 
     // Dự án chọn lọc
     "Projects delivered": "Dự án thực hiện",
@@ -57,8 +57,8 @@
       "Website, ứng dụng và thương hiệu, cùng một thói quen: bắt đầu từ con người, rồi lược bỏ phần thừa.",
     "Website project": "Dự án website",
     "Websites that explain one thing well": "Website nói rõ một điều",
-    "Landing pages and full websites, each built around one clear action. 500+ website projects delivered.":
-      "Landing page và website hoàn chỉnh, mỗi trang xoay quanh một hành động rõ ràng. Hơn 500 dự án đã bàn giao.",
+    "Landing pages and full websites, each built around one clear action. 350+ website projects delivered.":
+      "Landing page và website hoàn chỉnh, mỗi trang xoay quanh một hành động rõ ràng. Hơn 350 dự án đã bàn giao.",
     "Mobile project": "Dự án di động",
     "Mobile apps that fit one hand": "Ứng dụng vừa một bàn tay",
     "Zalo Mini Apps and mobile apps where the next step is always obvious. 35+ apps designed.":

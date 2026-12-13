@@ -203,7 +203,7 @@
       ],
       projects: [
         {
-          name: "Tham gia thiết kế và triển khai website trong hơn 500 dự án của đối tác và khách hàng",
+          name: "Tham gia thiết kế và triển khai website trong hơn 350 dự án của đối tác và khách hàng",
         },
         {
           name: "Các sản phẩm kỹ thuật số tập trung vào thiết kế website chuyên nghiệp và độc bản",
@@ -329,7 +329,7 @@
       ],
       projects: [
         {
-          name: "Took part in designing and delivering websites across 500+ partner and client projects",
+          name: "Took part in designing and delivering websites across 350+ partner and client projects",
         },
         {
           name: "Digital products focused on professional, one-of-a-kind website design",

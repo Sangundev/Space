@@ -13,7 +13,7 @@
   "use strict";
 
   /* ---------- Thông tin chung (sửa ở đây) ---------- */
-  const CV = "https://drive.google.com/file/d/1nyhRXXZiA-aZ3_29m67C_rXJYvu-MzBI/view?usp=sharing";
+  const CV = "https://drive.google.com/file/d/1NM2FZYTSMAeI21XnV1BBYmiTZ3kDDEfX/view?usp=sharing?usp=sharing";
   const SHOW = "https://sangundev.github.io/Showcase/home";
   const MAIL = "nguyenngocsang1682@gmail.com";
   const PHONE = "+84 37 405 9466";
@@ -45,8 +45,8 @@
     {
       id: "nasani", keys: ["nasani", "nina"], name: "Nasani", years: "11/2024 – 02/2026",
       lat: 10.8535, lng: 106.6265,
-      vi: "Nasani (2D Designer, website): thiết kế giao diện website độc bản, hoàn thành hơn 500 dự án; phối hợp chặt chẽ với Sales và Developer. Văn phòng ở Saigon ICT, Công viên phần mềm Quang Trung.",
-      en: "Nasani (2D Designer, websites): designed unique website interfaces, delivering 500+ projects; worked closely with Sales and Developers. Office at Saigon ICT, Quang Trung Software Park.",
+      vi: "Nasani (2D Designer, website): thiết kế giao diện website độc bản, hoàn thành hơn 350 dự án; phối hợp chặt chẽ với Sales và Developer. Văn phòng ở Saigon ICT, Công viên phần mềm Quang Trung.",
+      en: "Nasani (2D Designer, websites): designed unique website interfaces, delivering 350+ projects; worked closely with Sales and Developers. Office at Saigon ICT, Quang Trung Software Park.",
     },
   ];
 
@@ -238,14 +238,14 @@
     },
     {
       keys: ["du an", "san pham", "showcase", "project", "projects", "portfolio", "work samples"],
-      vi: "Sang làm 3 mảng: website (hơn 500 dự án), ứng dụng di động (hơn 35 ứng dụng) và thương hiệu. Có thể nói “mở website project”, “mở mobile project”, “mở branding project”.",
-      en: "Three areas: websites (500+ projects), mobile apps (35+) and branding. Try “open website project”, “open mobile project”, “open branding project”.",
+      vi: "Sang làm 3 mảng: website (hơn 350 dự án), ứng dụng di động (hơn 35 ứng dụng) và thương hiệu. Có thể nói “mở website project”, “mở mobile project”, “mở branding project”.",
+      en: "Three areas: websites (350+ projects), mobile apps (35+) and branding. Try “open website project”, “open mobile project”, “open branding project”.",
       links: [["Showcase", SHOW]],
     },
     {
       keys: ["website", "web", "landing page", "trang web"],
-      vi: "Mảng website: landing page và website hoàn chỉnh, hơn 500 dự án đã bàn giao.",
-      en: "Websites: landing pages and full websites, 500+ delivered.",
+      vi: "Mảng website: landing page và website hoàn chỉnh, hơn 350 dự án đã bàn giao.",
+      en: "Websites: landing pages and full websites, 350+ delivered.",
       links: [["Website", SHOW + "/website"]],
     },
     {
