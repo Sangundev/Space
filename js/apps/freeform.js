@@ -2297,6 +2297,7 @@
     ttl.addEventListener("input", () => {
       if (cb()) {
         cb().title = ttl.textContent.trim() || "Untitled";
+        cb().renamed = true;
         save();
       }
     });
@@ -2308,7 +2309,7 @@
     });
     ttl.addEventListener("blur", () => {
       if (cb()) {
-        ttl.textContent = cb().title;
+        ttl.textContent = titleOf(cb());
       }
     });
 
@@ -2319,7 +2320,7 @@
       undoStack = [];
       redoStack = [];
       closePop();
-      ttl.textContent = cb().title;
+      ttl.textContent = titleOf(cb());
       gal.hidden = true;
       board.hidden = false;
       root.classList.add("in-board");

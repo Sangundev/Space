@@ -118,7 +118,7 @@
       id: "miniai",
       name: "Miniai",
       role: "Product Designer",
-      years: "2021 – 2022",
+      years: "08/2023 – 03/2024",
       color: "#a78bfa",
       lat: 10.8425,
       lng: 106.711,
@@ -142,6 +142,7 @@
       highlights: [
         "Góp phần xây dựng thư viện giao diện được Miniai tiếp tục sử dụng và thương mại hóa cho các khách hàng mới sau khi tôi kết thúc thời gian làm việc.",
         "Phát triển hệ thống giao diện có khả năng tái sử dụng, mở rộng và tối ưu thời gian triển khai sản phẩm.",
+        "Cùng đội thiết kế hơn 20 Mini App, giúp doanh nghiệp chuyển từ catalogue in sang catalogue online trên Zalo.",
       ],
       cover: "assets/system/miniai/4.webp",
       logo: "assets/system/miniai/M.webp",
@@ -149,7 +150,7 @@
     {
       id: "digibird",
       name: "Digibird",
-      role: "UI/UX Designer (Zalo Mini App)",
+      role: "UI/UX Designer",
       years: "04/2024 – 10/2024",
       color: "#4da3ff",
       lat: 10.7905,
@@ -165,7 +166,7 @@
       ],
       projects: [
         {
-          name: "Tham gia thiết kế và triển khai hơn 35 ứng dụng Zalo Mini App, cùng hệ thống template đa dạng phục vụ nhiều lĩnh vực kinh doanh",
+          name: "Góp phần vào hơn 35 ứng dụng, Mini App và template thuộc nhiều lĩnh vực kinh doanh",
         },
         {
           name: "Tham gia phát triển các giải pháp số hóa quy trình vận hành, bán hàng và chăm sóc khách hàng trên nền tảng di động",
@@ -175,7 +176,7 @@
         },
       ],
       highlights: [
-        "Lần đầu làm việc trong môi trường chuyên nghiệp, có cơ hội tiếp cận quy trình thiết kế sản phẩm thực tế và các dự án gắn với nhiều thương hiệu lớn.",
+        "Có cơ hội làm việc theo quy trình thiết kế sản phẩm bài bản với design system sẵn có, và tham gia các dự án gắn với nhiều thương hiệu lớn.",
         "Nâng cao khả năng thiết kế giao diện đa ngành nghề, linh hoạt thích ứng với nhận diện thương hiệu và nhu cầu kinh doanh của từng khách hàng.",
         "Học cách xây dựng hệ thống giao diện mẫu (Template System) có tính tái sử dụng và linh hoạt cao, góp phần tối ưu thời gian thiết kế và triển khai sản phẩm.",
         "Cải thiện kỹ năng phối hợp liên phòng ban, tư duy giải quyết vấn đề và chuyển đổi yêu cầu kinh doanh thành trải nghiệm người dùng trực quan.",
@@ -187,7 +188,7 @@
       id: "nasani",
       name: "Nasani",
       aka: "Nina",
-      role: "2D Designer (Website)",
+      role: "UI/UX Designer",
       years: "11/2024 – 02/2026",
       color: "#4ade80",
       lat: 10.8535,
@@ -197,7 +198,7 @@
         "Lầu 3, Tòa nhà Saigon ICT, Lô 46 Công viên phần mềm Quang Trung, phường Trung Mỹ Tây, TP. Hồ Chí Minh",
       site: "https://maisonoffice.vn/cho-thue-van-phong-tphcm/quan-12/saigon-ict-tower-1/",
       tasks: [
-        "Phụ trách thiết kế giao diện các sản phẩm kỹ thuật số, tập trung vào tính độc bản và trải nghiệm trực quan cho website",
+        "Thiết kế wireframe và UI demo trên Figma, bàn giao hiệu ứng chuyển động và tương tác cho Developer",
         "Phối hợp chặt chẽ với bộ phận kinh doanh (Sales) và đội ngũ lập trình (Developer) để nắm bắt yêu cầu và triển khai thực tế",
         "Định hình phong cách thiết kế và tối ưu hóa các thành phần giao diện nhằm đáp ứng đa dạng nhu cầu của các dự án kỹ thuật số",
       ],
@@ -292,10 +293,11 @@
       highlights: [
         "Helped build an interface library that Miniai kept using and commercializing for new clients after I left.",
         "Developed a reusable, scalable interface system that shortened product delivery time.",
+        "Designed 20+ Mini Apps with the team, moving businesses from printed to online catalogs on Zalo.",
       ],
     },
     digibird: {
-      role: "UI/UX Designer (Zalo Mini App)",
+      role: "UI/UX Designer",
       highlightsTitle: "Experience & Lessons Learned",
       tasks: [
         "Responsible for interface design, the template system and industry-specific features on the Zalo Mini App platform",
@@ -304,7 +306,7 @@
       ],
       projects: [
         {
-          name: "Took part in designing and delivering 35+ Zalo Mini Apps and a diverse template system serving many business fields",
+          name: "Contributed to 35+ apps, Mini Apps and templates across multiple industries",
         },
         {
           name: "Took part in developing solutions that digitize operations, sales and customer care on mobile",
@@ -314,16 +316,16 @@
         },
       ],
       highlights: [
-        "My first time in a professional environment, with exposure to real product design processes and projects for major brands.",
+        "Worked within a structured product design process and an existing design system, on projects for major brands.",
         "Improved my ability to design interfaces across industries, adapting flexibly to each client's brand and business needs.",
         "Learned to build a highly reusable, flexible Template System that saves design and delivery time.",
         "Improved cross-team collaboration, problem solving and turning business requirements into intuitive user experiences.",
       ],
     },
     nasani: {
-      role: "2D Designer (Website)",
+      role: "UI/UX Designer",
       tasks: [
-        "Responsible for designing the interfaces of digital products, focusing on originality and visual experience for websites",
+        "Designed wireframes and UI demos in Figma, and handed off motion and interaction effects to developers",
         "Worked closely with Sales and Developers to understand requirements and deliver in practice",
         "Shaped the design style and optimized interface components to meet the varied needs of digital projects",
       ],

@@ -31,7 +31,7 @@
   const PROJECT_OTHER = PROJECT_URL + "/other";
 
   const CV_URL =
-    "https://drive.google.com/file/d/1NM2FZYTSMAeI21XnV1BBYmiTZ3kDDEfX/view?usp=sharing?usp=sharing";
+    "https://drive.google.com/file/d/1NM2FZYTSMAeI21XnV1BBYmiTZ3kDDEfX/view?usp=sharing";
   const FILES = {
     website_project: {
       name: "Website_project",
@@ -102,7 +102,7 @@
       link: PROJECT_WEB,
     },
     mp_mini: {
-      name: "Mini app",
+      name: "Zalo Mini App",
       img: "folder",
       date: "2026-02-11",
       link: PROJECT_MINI,

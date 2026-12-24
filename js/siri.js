@@ -13,11 +13,11 @@
   "use strict";
 
   /* ---------- Thông tin chung (sửa ở đây) ---------- */
-  const CV = "https://drive.google.com/file/d/1NM2FZYTSMAeI21XnV1BBYmiTZ3kDDEfX/view?usp=sharing?usp=sharing";
+  const CV = "https://drive.google.com/file/d/1NM2FZYTSMAeI21XnV1BBYmiTZ3kDDEfX/view?usp=sharing";
   const SHOW = "https://sangundev.github.io/Showcase/home";
   const MAIL = "nguyenngocsang1682@gmail.com";
-  const PHONE = "+84 37 405 9466";
-  const ZALO = "03333 62 880";
+  const PHONE = "+84 374 059 466";
+  const ZALO = "0374 059 466";
   const FB = "https://www.facebook.com/ngocsang2611";
   const GITHUB = "https://github.com/Sangundev";
 
@@ -33,20 +33,20 @@
     {
       id: "miniai", keys: ["miniai"], name: "Miniai", years: "08/2023 – 03/2024",
       lat: 10.8425, lng: 106.711,
-      vi: "Miniai (Product Designer): một trong những thành viên đầu tiên xây đội Zalo Mini App; nghiên cứu hành vi người dùng Việt Nam; thiết kế template, hồ sơ, tích điểm, khách hàng thân thiết, trò chơi; xây thư viện template tái sử dụng (KFC, YADEA, Pernod Ricard, Nerman, Nha khoa Việt Mỹ); tham gia sự kiện chuyển đổi số để thu thập phản hồi.",
-      en: "Miniai (Product Designer): one of the first members of the Zalo Mini App team; researched Vietnamese user behaviour; designed templates, profiles, loyalty points and games; built a reusable template library (KFC, YADEA, Pernod Ricard, Nerman, Viet My Dental); joined digital transformation events to collect feedback.",
+      vi: "Miniai (Product Designer): một trong những thành viên đầu tiên xây đội Zalo Mini App; thiết kế hơn 20 Mini App cùng team; nghiên cứu người dùng tại các booth sự kiện; thiết kế mini game, voucher, hạng thành viên; xây thư viện template đa ngành 2 phiên bản (KFC, YADEA, Pernod Ricard, Nerman, Nha khoa Việt Mỹ).",
+      en: "Miniai (Product Designer): one of the first members of the Zalo Mini App team; designed 20+ Mini Apps with the team; researched users on-site at event booths; designed mini games, vouchers and loyalty tiers; built a 2-version multi-industry template library (KFC, YADEA, Pernod Ricard, Nerman, Viet My Dental).",
     },
     {
       id: "digibird", keys: ["digibird"], name: "Digibird", years: "04/2024 – 10/2024",
       lat: 10.7905, lng: 106.757,
-      vi: "Digibird (UI/UX Designer, Zalo Mini App): thiết kế và triển khai hơn 35 ứng dụng cùng hệ thống template đa ngành; tối ưu User Flow; làm việc trong hệ sinh thái khách hàng như Vinamilk, Viettel Money, Castrol, Nutifood, PNJ, FPT Shop, ZaloPay, MoMo, VNPAY.",
-      en: "Digibird (UI/UX Designer, Zalo Mini App): designed and delivered 35+ apps and a multi-industry template system; optimised user flows; worked in an ecosystem with Vinamilk, Viettel Money, Castrol, Nutifood, PNJ, FPT Shop, ZaloPay, MoMo, VNPAY.",
+      vi: "Digibird (UI/UX Designer, Zalo Mini App): tham gia hơn 35 ứng dụng, Mini App và template đa ngành; chuyển yêu cầu khách hàng thành User Flow và layout theo design system có sẵn; làm việc trong hệ sinh thái khách hàng như Vinamilk, Viettel Money, Castrol, Nutifood, PNJ, FPT Shop, ZaloPay, MoMo, VNPAY.",
+      en: "Digibird (UI/UX Designer, Zalo Mini App): contributed to 35+ apps, Mini Apps and templates; turned client requirements into user flows and layouts using an existing design system; worked in an ecosystem with Vinamilk, Viettel Money, Castrol, Nutifood, PNJ, FPT Shop, ZaloPay, MoMo, VNPAY.",
     },
     {
       id: "nasani", keys: ["nasani", "nina"], name: "Nasani", years: "11/2024 – 02/2026",
       lat: 10.8535, lng: 106.6265,
-      vi: "Nasani (2D Designer, website): thiết kế giao diện website độc bản, hoàn thành hơn 350 dự án; phối hợp chặt chẽ với Sales và Developer. Văn phòng ở Saigon ICT, Công viên phần mềm Quang Trung.",
-      en: "Nasani (2D Designer, websites): designed unique website interfaces, delivering 350+ projects; worked closely with Sales and Developers. Office at Saigon ICT, Quang Trung Software Park.",
+      vi: "Nasani (UI/UX Designer, website): thiết kế wireframe và demo UI trên Figma, bàn giao kèm hiệu ứng motion, tham gia hơn 350 dự án; phối hợp chặt chẽ với Sales và Developer. Văn phòng ở Saigon ICT, Công viên phần mềm Quang Trung.",
+      en: "Nasani (UI/UX Designer, websites): designed wireframes and UI demos in Figma, handed off with motion effects, worked on 350+ projects; worked closely with Sales and Developers. Office at Saigon ICT, Quang Trung Software Park.",
     },
   ];
 
@@ -115,8 +115,8 @@
     },
     {
       keys: ["la ai", "gioi thieu", "ban than", "sang la", "ten gi", "who is", "who are", "introduce", "name"],
-      vi: "Ngọc Sang là nhà thiết kế sản phẩm và UI ở TP. Hồ Chí Minh, gần 3 năm kinh nghiệm, làm website, ứng dụng di động, Mini App và thương hiệu. Phong cách: hiện đại, tối giản, rõ ràng, thực tế.",
-      en: "Ngoc Sang is a product and UI designer in Ho Chi Minh City with nearly 3 years of experience in websites, mobile apps, Mini Apps and branding. His style: modern, minimal, clear and practical.",
+      vi: "Ngọc Sang là Product Designer ở TP. Hồ Chí Minh, hơn 3 năm kinh nghiệm, làm website, ứng dụng di động, Mini App và thương hiệu. Phong cách: hiện đại, tối giản, rõ ràng, thực tế.",
+      en: "Ngoc Sang is a Product Designer in Ho Chi Minh City with 3+ years of experience in websites, mobile apps, Mini Apps and branding. His style: modern, minimal, clear and practical.",
       links: [["Profile", "portfolio.html"]],
     },
     {
@@ -211,10 +211,15 @@
     },
     {
       keys: ["kinh nghiem", "lam o dau", "cong ty", "cong viec", "lich su", "experience", "worked", "company", "career", "job history"],
-      vi: "• Miniai (08/2023 – 03/2024): Product Designer\n• Digibird (04/2024 – 10/2024): UI/UX Designer, Zalo Mini App\n• Nasani (11/2024 – 02/2026): 2D Designer, website\nBảo mình “mở bản đồ Nasani” để xem trên Design Journey.",
-      en: "• Miniai (Aug 2023 – Mar 2024): Product Designer\n• Digibird (Apr 2024 – Oct 2024): UI/UX Designer, Zalo Mini App\n• Nasani (Nov 2024 – Feb 2026): 2D Designer, websites\nSay “open map Nasani” to see it on Design Journey.",
+      vi: "• Miniai (08/2023 – 03/2024): Product Designer\n• Digibird (04/2024 – 10/2024): UI/UX Designer, Zalo Mini App\n• Nasani (11/2024 – 02/2026): UI/UX Designer, website\n• Freelancer (04/2026 – nay): Product Designer\nBảo mình “mở bản đồ Nasani” để xem trên Design Journey.",
+      en: "• Miniai (Aug 2023 – Mar 2024): Product Designer\n• Digibird (Apr 2024 – Oct 2024): UI/UX Designer, Zalo Mini App\n• Nasani (Nov 2024 – Feb 2026): UI/UX Designer, websites\n• Freelancer (Apr 2026 – Present): Product Designer\nSay “open map Nasani” to see it on Design Journey.",
     },
     ...CO.map((c) => ({ keys: c.keys, vi: c.vi, en: c.en, links: c.links })),
+    {
+      keys: ["freelancer", "dudi", "nors", "inman", "mia town", "nha dep", "omini"],
+      vi: "Freelancer (04/2026 – nay), Product Designer: hợp tác với Dudi Studio, Nors Digital làm website cho khách ở Việt Nam và Trung Quốc (Inman Industry, Mia Town); làm hình ảnh thương hiệu và e-commerce cho Nhà Đẹp 3M, Omini Cat.",
+      en: "Freelancer (Apr 2026 – Present), Product Designer: works with Dudi Studio and Nors Digital on websites for clients in Vietnam and China (Inman Industry, Mia Town); delivers brand and e-commerce visuals for Nhà Đẹp 3M and Omini Cat.",
+    },
     {
       keys: ["vinamilk", "kfc", "momo", "zalopay", "pnj", "viettel money", "castrol", "nutifood", "fpt shop", "vnpay", "yadea", "pernod", "nerman", "nha khoa", "khach hang tieu bieu", "client brands"],
       vi: "Sang từng tham gia dự án cho nhiều thương hiệu: KFC, YADEA, Pernod Ricard, Nerman, Nha khoa Việt Mỹ (Miniai); Vinamilk, Viettel Money, Castrol, Nutifood, PNJ, FPT Shop, ZaloPay, MoMo, VNPAY (hệ sinh thái Digibird).",
@@ -222,13 +227,13 @@
     },
     {
       keys: ["hoc o dau", "hoc truong", "truong", "hoc van", "dai hoc", "bang cap", "education", "study", "studied", "university", "degree"],
-      vi: "Sang học Cử nhân Kỹ thuật phần mềm tại HUTECH (2020 – 2024), tốt nghiệp loại Giỏi.",
-      en: "Sang holds a Bachelor of Software Engineering from HUTECH (2020 – 2024), Good classification.",
+      vi: "Sang học Cử nhân Kỹ thuật phần mềm tại HUTECH (2020 – 2024), tốt nghiệp loại Giỏi, GPA 3.44/4.0.",
+      en: "Sang holds a Bachelor of Software Engineering from HUTECH (2020 – 2024), Good classification, GPA 3.44/4.0.",
     },
     {
       keys: ["ky nang", "cong cu", "phan mem", "biet dung", "figma", "photoshop", "illustrator", "framer", "sketch", "skill", "skills", "tool", "tools", "software"],
-      vi: "Công cụ: Figma, Framer, Sketch, Illustrator, Photoshop. Kỹ năng: UI/UX, thiết kế thương hiệu, nghiên cứu người dùng, ứng dụng AI vào quy trình thiết kế.",
-      en: "Tools: Figma, Framer, Sketch, Illustrator, Photoshop. Skills: UI/UX, brand design, user research and AI in the design process.",
+      vi: "Thiết kế: UI/UX, User Flow, Wireframe, Prototype, UI Template, Motion, thương hiệu. Nghiên cứu: hành vi người dùng mobile, FullStory, Lookback. Công cụ: Figma, Sketch, Framer, Photoshop, Illustrator, công cụ thiết kế AI.",
+      en: "Design: UI/UX, user flows, wireframing, prototyping, UI templates, motion, branding. Research: mobile user behavior, FullStory, Lookback. Tools: Figma, Sketch, Framer, Photoshop, Illustrator, AI design tools.",
     },
     {
       keys: ["lap trinh", "code", "coding", "developer", "programming", "javascript", "docker", "html css"],
@@ -244,14 +249,14 @@
     },
     {
       keys: ["website", "web", "landing page", "trang web"],
-      vi: "Mảng website: landing page và website hoàn chỉnh, hơn 350 dự án đã bàn giao.",
-      en: "Websites: landing pages and full websites, 350+ delivered.",
+      vi: "Mảng website: landing page và website hoàn chỉnh, đã tham gia hơn 350 dự án.",
+      en: "Websites: landing pages and full websites, worked on 350+ projects.",
       links: [["Website", SHOW + "/website"]],
     },
     {
       keys: ["mobile", "mini app", "ung dung", "di dong", "zalo", "app di dong"],
-      vi: "Mảng di động: Zalo Mini App và ứng dụng di động, đã thiết kế hơn 35 ứng dụng.",
-      en: "Mobile: Zalo Mini Apps and mobile apps, 35+ designed.",
+      vi: "Mảng di động: Zalo Mini App và ứng dụng di động, đã tham gia hơn 35 ứng dụng.",
+      en: "Mobile: Zalo Mini Apps and mobile apps, contributed to 35+.",
       links: [["Mini App", SHOW + "/mini-app"]],
     },
     {
@@ -274,7 +279,7 @@
       keys: ["lien he", "email", "mail", "thue", "tuyen dung", "contact", "hire", "reach", "available", "freelance", "zalo", "facebook", "github", "so dien thoai", "phone"],
       vi: "Sang đang sẵn sàng nhận việc.\nEmail: " + MAIL + "\nĐiện thoại: " + PHONE + "\nZalo: " + ZALO,
       en: "Sang is open to new work.\nEmail: " + MAIL + "\nPhone: " + PHONE + "\nZalo: " + ZALO,
-      links: [["Email", "mailto:" + MAIL], ["Zalo", "https://zalo.me/0333362880"], ["Facebook", FB], ["GitHub", GITHUB]],
+      links: [["Email", "mailto:" + MAIL], ["Zalo", "https://zalo.me/0374059466"], ["Facebook", FB], ["GitHub", GITHUB]],
     },
     {
       keys: ["cv", "ho so", "resume"],

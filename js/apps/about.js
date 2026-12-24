@@ -18,16 +18,16 @@
   ];
 
   const TEXT_EN = [
-    "Hi, I'm Ngọc Sang, a Designer based in Ho Chi Minh City, Vietnam.",
-    "With 3 years of experience in the design industry, I focus on creating modern, minimal, and user-friendly digital experiences. My areas of expertise include Web Design, UI/UX Design, Mobile App Design, Mini App Design, and Visual Design. I enjoy transforming ideas into intuitive, visually appealing interfaces that deliver meaningful and practical experiences.",
+    "Hi, I'm Ngọc Sang, a Product Designer based in Ho Chi Minh City, Vietnam.",
+    "With a software engineering background and 3+ years of experience, I design websites, mobile apps, Zalo Mini Apps and brand identities. I bring brand stories into digital products and optimize user journeys from brand discovery to customer retention.",
     "I'm always curious about new technologies and passionate about learning through real-world projects. I believe great design comes from finding the right balance between creativity, functionality, and user experience.",
     "I'm constantly seeking new ideas, fresh challenges, and opportunities to grow while continuously refining my design thinking and skills.",
     "Welcome to my portfolio — feel free to explore my work and discover the projects I've created.",
   ];
 
   const TEXT_VI = [
-    "Xin chào, mình là Ngọc Sang, một Designer đang sống tại TP. Hồ Chí Minh, Việt Nam.",
-    "Với 3 năm kinh nghiệm trong ngành thiết kế, mình tập trung tạo ra những trải nghiệm số hiện đại, tối giản và thân thiện với người dùng. Lĩnh vực chuyên môn gồm Web Design, UI/UX Design, Mobile App Design, Mini App Design và Visual Design. Mình thích biến ý tưởng thành những giao diện trực quan, đẹp mắt, mang lại trải nghiệm thiết thực và có ý nghĩa.",
+    "Xin chào, mình là Ngọc Sang, một Product Designer đang sống tại TP. Hồ Chí Minh, Việt Nam.",
+    "Với nền tảng kỹ thuật phần mềm và hơn 3 năm kinh nghiệm, mình thiết kế website, ứng dụng di động, Zalo Mini App và nhận diện thương hiệu. Mình đưa câu chuyện thương hiệu vào sản phẩm số và tối ưu hành trình người dùng, từ lúc biết đến thương hiệu cho tới khi quay lại.",
     "Mình luôn tò mò về công nghệ mới và đam mê học hỏi qua các dự án thực tế. Mình tin thiết kế tốt đến từ sự cân bằng giữa sáng tạo, tính năng và trải nghiệm người dùng.",
     "Mình không ngừng tìm kiếm ý tưởng mới, thử thách mới và cơ hội để phát triển, đồng thời liên tục trau dồi tư duy và kỹ năng thiết kế.",
     "Chào mừng bạn đến với portfolio của mình — hãy thoải mái khám phá các dự án mình đã thực hiện.",

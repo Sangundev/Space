@@ -9,7 +9,7 @@
         "Hoặc chỉ cần trò chuyện về thiết kế cũng được.",
       ],
     },
-    phone: "+84 37 405 9466",
+    phone: "+84 374 059 466 (Zalo)",
     email: "nguyenngocsang1682@gmail.com",
     linkedin: "https://www.linkedin.com/in/your-profile",
     linkedinLabel: "LinkedIn",

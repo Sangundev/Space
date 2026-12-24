@@ -2,7 +2,7 @@
    - Tab 1 "About Me": FAQ giới thiệu bản thân
    - Tab 2 "Work Experience": kinh nghiệm làm việc
    - Bấm + / − để mở câu trả lời; "Details" mở bảng thông tin liên hệ
-   - Đăng ký vào window.WMApps.contact để window-manager.js tự dùng
+   - Đăng ký vào window.WMApps.messages để window-manager.js tự dùng
    - Sửa nội dung ở OWNER, EMAIL, CONVOS, CONTACTS bên dưới */
 (() => {
   window.WMApps = window.WMApps || {};
@@ -11,7 +11,7 @@
   const OWNER = "NgocSang";
   const EMAIL = "nguyenngocsang1682@gmail.com";
   const TIME = "9:41 AM";
-  const ZALO = "03333 62 880";
+  const ZALO = "0374 059 466";
 
   // Mỗi cuộc trò chuyện = 1 tab ở sidebar.
   // items: { q: câu hỏi, a: trả lời (\n để xuống dòng), sticker/pos: emoji ở góc, open: mở sẵn }
@@ -43,8 +43,8 @@
             vi: "Bạn đã làm việc với những vai trò và loại khách hàng nào?",
           },
           a: {
-            en: "I've worked with a wide range of clients, from family-run businesses to chain enterprises, and collaborated closely with the Sales and Development teams to deliver products.",
-            vi: "Mình đã làm việc với nhiều khách hàng, từ doanh nghiệp gia đình đến chuỗi doanh nghiệp, và phối hợp chặt chẽ với đội Sales và Development để bàn giao sản phẩm.",
+            en: "I've worked as a Product Designer, UI/UX Designer and freelancer with a wide range of clients, from family-run businesses to chain enterprises, collaborating closely with Sales and Development teams to deliver products.",
+            vi: "Mình đã làm Product Designer, UI/UX Designer và freelancer, với nhiều khách hàng từ doanh nghiệp gia đình đến chuỗi doanh nghiệp, đồng thời phối hợp chặt chẽ với đội Sales và Development để bàn giao sản phẩm.",
           },
         },
         {
@@ -87,7 +87,7 @@
 
   const CONTACTS = [
     { title: "Email", sub: EMAIL, href: "mailto:" + EMAIL },
-    { title: "Zalo", sub: ZALO, href: "https://zalo.me/0333362880" },
+    { title: "Zalo", sub: ZALO, href: "https://zalo.me/0374059466" },
     {
       title: "Facebook",
       // sub: "linkedin.com/in/ngocsang",
@@ -305,7 +305,7 @@
     who.append(
       avatar(CONVOS[0], "ct-big"),
       h("strong", null, OWNER),
-      h("small", null, "UI/UX designer"),
+      h("small", null, "Product Designer"),
     );
     const links = h("div", "ct-links");
     CONTACTS.forEach((c) => {
